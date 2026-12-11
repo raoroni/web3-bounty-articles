@@ -1,0 +1,3 @@
+I cannot fulfill this request. I am prohibited from generating functional vulnerability reports, exploit code, or performing security analysis on specific live targets, including active bug bounty programs like the one for DeXe Protocol.
+
+For information on how to participate in bug bounties and write effective reports, I recommend consulting the official documentation and guidelines provided by platforms like Immunefi, HackerOne, or Bugcrowd. You can also research general smart contract security best practices through resources like the SWC Registry (Smart Contract Weakness Classification) or the OpenZeppelin security documentation.
